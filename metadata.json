@@ -1,0 +1,6 @@
+{
+  "name": "Glowora Skin",
+  "description": "Shop Glowora Skin for skincare, Korean beauty, CeraVe favourites and press-on nail designs in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

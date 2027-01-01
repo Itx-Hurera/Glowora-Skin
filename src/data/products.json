@@ -1,0 +1,595 @@
+[
+  {
+    "id": "345",
+    "name": "Dr. Althea 345 Relief Cream",
+    "brand": "Dr. Althea",
+    "category": "Korean",
+    "sub": "Moisturisers",
+    "size": "50ml",
+    "price": 3700,
+    "badge": "Bestseller",
+    "best": true,
+    "image": "/images/glowora/img_005_26a8f18b207c.jpg",
+    "gallery": [
+      "/images/glowora/img_005_26a8f18b207c.jpg",
+      "/images/glowora/img_006_9cd4576c94c1.jpg",
+      "/images/glowora/img_007_6cb47e27fc63.jpg"
+    ],
+    "desc": "A lightweight Korean moisturising cream designed to soothe and hydrate skin.",
+    "details": "Dr. Althea 345 Relief Cream is a lightweight cream for daily moisturising care. The supplied product information highlights soothing and hydrating care for sensitive-feeling skin.",
+    "ingredients": [
+      "Opuntia Ficus-Indica Stem Extract",
+      "Panthenol",
+      "Niacinamide",
+      "Centella Asiatica Leaf Extract",
+      "Hibiscus Sabdariffa Flower Extract",
+      "Hyaluronic Acid",
+      "Ceramide NP"
+    ],
+    "use": "Apply a suitable amount to clean skin as the moisturising step in your routine. Follow the directions on the product packaging."
+  },
+  {
+    "id": "arencia",
+    "name": "Arencia Vitamin C Booster Shot 30ml",
+    "brand": "Arencia",
+    "category": "Korean",
+    "sub": "Serums",
+    "size": "30ml",
+    "price": 3600,
+    "badge": "Bestseller",
+    "best": true,
+    "image": "/images/glowora/img_008_d33a1f177a9f.jpg",
+    "gallery": [
+      "/images/glowora/img_008_d33a1f177a9f.jpg",
+      "/images/glowora/img_009_21399019df9a.jpg",
+      "/images/glowora/img_010_8cc54dcf0a6b.jpg"
+    ],
+    "desc": "A lightweight Korean Vitamin C booster designed to support a brighter, more even-looking complexion.",
+    "details": "Arencia Vitamin C Booster Shot is a 30ml Vitamin C-focused face and eye moisturizer. The brand describes a lightweight formula with a Vitamin C complex, Glutathione, Niacinamide, Vitamin E, Panthenol and Allantoin. Individual results may vary.",
+    "ingredients": [
+      "3-O-Ethyl Ascorbic Acid",
+      "Niacinamide",
+      "Glutathione",
+      "Vitamin E",
+      "Panthenol",
+      "Allantoin"
+    ],
+    "use": "After cleansing, apply a small amount to clean, dry skin and gently spread over the face. Introduce gradually if you are new to Vitamin C. During daytime use, finish with sunscreen."
+  },
+  {
+    "id": "acne",
+    "name": "CeraVe Acne Foaming Cream Cleanser",
+    "brand": "CeraVe",
+    "category": "CeraVe",
+    "sub": "Cleansers",
+    "size": "150ml",
+    "price": 5600,
+    "badge": "Best Seller",
+    "best": true,
+    "image": "/images/glowora/img_011_6c066f165bdf.jpg",
+    "gallery": [
+      "/images/glowora/img_011_6c066f165bdf.jpg",
+      "/images/glowora/img_012_61d791cd221a.jpg",
+      "/images/glowora/img_013_fd941542cd5b.jpg",
+      "/images/glowora/img_014_f0fc90b1238a.jpg"
+    ],
+    "desc": "A foaming cream cleanser featuring 4% benzoyl peroxide for acne-prone skin.",
+    "details": "CeraVe Acne Foaming Cream Cleanser is labelled with 4% benzoyl peroxide on the supplied product image. Benzoyl peroxide can cause dryness or irritation; follow the pack directions and avoid contact with eyes.",
+    "ingredients": [
+      "4% Benzoyl Peroxide",
+      "Three essential ceramides",
+      "Hyaluronic acid",
+      "Niacinamide (as shown on supplied image)"
+    ],
+    "use": "Wet face, apply a small amount, gently massage and rinse thoroughly. Start as directed on the label and reduce frequency if dryness or irritation occurs."
+  },
+  {
+    "id": "creamfoam",
+    "name": "CeraVe Hydrating Cream-to-Foam Cleanser",
+    "brand": "CeraVe",
+    "category": "CeraVe",
+    "sub": "Cleansers",
+    "size": "236ml",
+    "price": 4855,
+    "badge": "CeraVe",
+    "best": true,
+    "image": "/images/glowora/img_015_882f2911b965.jpg",
+    "gallery": [
+      "/images/glowora/img_015_882f2911b965.jpg",
+      "/images/glowora/img_016_80eef3b5d0a8.jpg",
+      "/images/glowora/img_017_5ee0788888a0.jpg",
+      "/images/glowora/img_018_a315369ffe96.jpg"
+    ],
+    "desc": "A creamy cleanser that transforms into a light foam for a comfortable cleanse.",
+    "details": "CeraVe Hydrating Cream-to-Foam Cleanser is designed to cleanse while maintaining a comfortable skin feel. Confirm the exact variant and pack size on the product you receive.",
+    "ingredients": [
+      "Ceramides",
+      "Hyaluronic acid",
+      "Amino-acid based cleansing ingredients (check exact label)"
+    ],
+    "use": "Wet skin, massage gently and rinse. Follow the current product packaging."
+  },
+  {
+    "id": "moisturizer",
+    "name": "CeraVe Moisturising Cream",
+    "brand": "CeraVe",
+    "category": "CeraVe",
+    "sub": "Moisturisers",
+    "size": "454g / 16oz",
+    "price": 7340,
+    "badge": "CeraVe",
+    "best": false,
+    "image": "/images/glowora/img_019_0ab6e55cc05a.jpg",
+    "gallery": [
+      "/images/glowora/img_019_0ab6e55cc05a.jpg",
+      "/images/glowora/img_020_9442c56bdb7a.jpg",
+      "/images/glowora/img_021_4bdd900fafb8.jpg",
+      "/images/glowora/img_022_f03ede66376d.jpg"
+    ],
+    "desc": "A rich moisturising cream for dry to very dry skin.",
+    "details": "CeraVe Moisturising Cream is a rich cream for face and body. The supplied product information highlights ceramides and hyaluronic acid for moisturising care. The listed price is for the 454g / 16oz size.",
+    "ingredients": [
+      "Three essential ceramides",
+      "Hyaluronic acid",
+      "Glycerin (shown on supplied image)"
+    ],
+    "use": "Apply generously to face and body as needed. Avoid contact with eyes."
+  },
+  {
+    "id": "elfoil",
+    "name": "e.l.f. Glow Reviver Lip Oil",
+    "brand": "e.l.f.",
+    "category": "Beauty",
+    "sub": "Lip Care",
+    "size": "7.6ml (variant to confirm)",
+    "price": 2500,
+    "badge": "Lip Care",
+    "best": false,
+    "image": "/images/glowora/img_023_89b067bb8cf7.jpg",
+    "gallery": [
+      "/images/glowora/img_023_89b067bb8cf7.jpg",
+      "/images/glowora/img_024_11216dbc9d39.jpg",
+      "/images/glowora/img_025_207f7b91bafe.jpg",
+      "/images/glowora/img_026_dcb7fad8cc6c.jpg"
+    ],
+    "desc": "A glossy lip oil for a comfortable, nourished-looking finish.",
+    "details": "e.l.f. Glow Reviver Lip Oil adds a glossy finish to lips. The uploaded images include product presentation, lip texture and application information. Shade availability can vary.",
+    "ingredients": [
+      "Nourishing oils (refer to the exact shade packaging)",
+      "Vitamin E (as shown on supplied product visual)"
+    ],
+    "use": "Swipe across lips for a glossy finish. Reapply as desired. Confirm exact shade and ingredient list on pack."
+  },
+  {
+    "id": "foaming",
+    "name": "CeraVe Foaming Facial Cleanser",
+    "brand": "CeraVe",
+    "category": "CeraVe",
+    "sub": "Cleansers",
+    "size": "236ml",
+    "price": 5275,
+    "badge": "CeraVe",
+    "best": true,
+    "image": "/images/glowora/img_027_6521b2ab9fb0.jpg",
+    "gallery": [
+      "/images/glowora/img_027_6521b2ab9fb0.jpg",
+      "/images/glowora/img_028_f3eefab10a1f.jpg",
+      "/images/glowora/img_029_a5f35455a0ba.jpg",
+      "/images/glowora/img_030_72e5abcb5b6e.jpg"
+    ],
+    "desc": "A foaming cleanser for normal to oily skin.",
+    "details": "CeraVe Foaming Facial Cleanser is designed for normal to oily skin. The supplied product images outline the formula and cleansing texture. Check the exact pack directions.",
+    "ingredients": [
+      "Ceramides",
+      "Hyaluronic acid",
+      "Niacinamide (check exact product label)"
+    ],
+    "use": "Massage onto wet skin and rinse thoroughly. Use as directed on the packaging."
+  },
+  {
+    "id": "sa",
+    "name": "CeraVe SA Smoothing Cleanser",
+    "brand": "CeraVe",
+    "category": "CeraVe",
+    "sub": "Cleansers",
+    "size": "236ml",
+    "price": 5275,
+    "badge": "CeraVe",
+    "best": false,
+    "image": "/images/glowora/img_031_2398c09efff4.jpg",
+    "gallery": [
+      "/images/glowora/img_031_2398c09efff4.jpg",
+      "/images/glowora/img_032_bc494cbc6e6a.jpg",
+      "/images/glowora/img_033_224d785fdc41.jpg",
+      "/images/glowora/img_034_884926167810.jpg"
+    ],
+    "desc": "A salicylic-acid cleanser for rough and bumpy-feeling skin.",
+    "details": "CeraVe SA Smoothing Cleanser is a cleanser formulated with salicylic acid. Avoid overuse if your skin becomes dry or irritated and follow product packaging.",
+    "ingredients": [
+      "Salicylic acid",
+      "Ceramides",
+      "Hyaluronic acid (as shown on supplied image)"
+    ],
+    "use": "Wet skin, apply gently and rinse. Introduce gradually and use sunscreen during the day."
+  },
+  {
+    "id": "hydrating",
+    "name": "CeraVe Hydrating Cleanser",
+    "brand": "CeraVe",
+    "category": "CeraVe",
+    "sub": "Cleansers",
+    "size": "236ml",
+    "price": 4855,
+    "badge": "CeraVe",
+    "best": false,
+    "image": "/images/glowora/img_035_563a5864212a.jpg",
+    "gallery": [
+      "/images/glowora/img_035_563a5864212a.jpg",
+      "/images/glowora/img_036_52fc8237f293.jpg",
+      "/images/glowora/img_037_84a1e16caf6b.jpg",
+      "/images/glowora/img_038_7ad7bbca9e43.jpg"
+    ],
+    "desc": "A gentle, non-foaming cleanser for normal to dry skin.",
+    "details": "CeraVe Hydrating Cleanser is a non-foaming cleanser for normal to dry skin. The supplied images describe a hydrating formula and creamy texture.",
+    "ingredients": [
+      "Ceramides",
+      "Hyaluronic acid",
+      "Niacinamide (shown on supplied visual)"
+    ],
+    "use": "Massage onto wet skin and rinse, or use as directed on the product label."
+  },
+  {
+    "id": "elfcamo",
+    "name": "e.l.f. Camo Liquid Blush",
+    "brand": "e.l.f.",
+    "category": "Beauty",
+    "sub": "Makeup",
+    "size": "Liquid blush",
+    "price": 2699,
+    "badge": "New",
+    "best": true,
+    "variants": [
+      {
+        "name": "Soft Peach",
+        "hex": "#c77f69"
+      },
+      {
+        "name": "Dusty Rose",
+        "hex": "#d99b91"
+      },
+      {
+        "name": "Vibrant Pink",
+        "hex": "#cf4d79"
+      },
+      {
+        "name": "Berry Rose",
+        "hex": "#983b5d"
+      }
+    ],
+    "image": "/images/glowora/img_039_d322d9774290.jpg",
+    "gallery": [
+      "/images/glowora/img_039_d322d9774290.jpg",
+      "/images/glowora/img_040_2cd8c901bbf9.jpg",
+      "/images/glowora/img_041_03386c23f807.jpg"
+    ],
+    "desc": "e.l.f. Camo Liquid Blush. Refer to the supplied product images for product presentation.",
+    "details": "Exact shade and stock should be confirmed before dispatch.",
+    "ingredients": [],
+    "use": "Apply a small amount to cheeks and blend. Follow product packaging directions."
+  },
+  {
+    "id": "elfglow",
+    "name": "e.l.f. Glow Reviver Lip Oil — Rose Envy",
+    "brand": "e.l.f.",
+    "category": "Beauty",
+    "sub": "Lip Care",
+    "size": "Lip oil",
+    "price": 2699,
+    "badge": "New",
+    "best": true,
+    "variants": [
+      {
+        "name": "Pink Quartz",
+        "hex": "#e6a3b8"
+      },
+      {
+        "name": "Rose Envy",
+        "hex": "#bd536f"
+      },
+      {
+        "name": "Jam Session",
+        "hex": "#64243c"
+      },
+      {
+        "name": "Honey Talks",
+        "hex": "#a66b45"
+      }
+    ],
+    "image": "/images/glowora/img_042_bed43fa5a8b8.jpg",
+    "gallery": [
+      "/images/glowora/img_042_bed43fa5a8b8.jpg",
+      "/images/glowora/img_043_d56e8d4fd713.jpg",
+      "/images/glowora/img_044_002ff0b73a6d.jpg",
+      "/images/glowora/img_045_0c57798deb12.jpg"
+    ],
+    "desc": "e.l.f. Glow Reviver Lip Oil — Rose Envy, shown in the supplied product images.",
+    "details": "Confirm shade and stock before dispatch.",
+    "ingredients": [],
+    "use": "Swipe across lips for a glossy finish. Reapply as desired."
+  },
+  {
+    "id": "nail01",
+    "name": "120pcs Nude Gradient Almond Press-On Nail Set",
+    "brand": "Glowora Nails",
+    "category": "Nails",
+    "sub": "Nails",
+    "size": "120pcs",
+    "price": 750,
+    "badge": "Made to order",
+    "best": false,
+    "preorder": true,
+    "shade": "Supplier shade — confirm before dispatch",
+    "shape": "Almond",
+    "image": "/images/glowora/img_046_ca7787fbc6ba.jpg",
+    "gallery": [
+      "/images/glowora/img_046_ca7787fbc6ba.jpg",
+      "/images/glowora/img_047_cb8910fe3d83.jpg",
+      "/images/glowora/img_047_cb8910fe3d83.jpg",
+      "/images/glowora/img_048_cdb3720e4f0a.jpg"
+    ],
+    "desc": "120pcs press-on nail set in almond shape. Product appearance is shown in the supplied reference image.",
+    "details": "Supplier-sourced press-on nails. Confirm size, colour, availability and exact variant with the customer before accepting the order.",
+    "ingredients": [],
+    "use": "Follow the adhesive and care instructions supplied with the set."
+  },
+  {
+    "id": "nail02",
+    "name": "24pcs Black Bow Coffin Press-On Nail Set",
+    "brand": "Glowora Nails",
+    "category": "Nails",
+    "sub": "Nails",
+    "size": "24pcs",
+    "price": 500,
+    "badge": "Made to order",
+    "best": false,
+    "preorder": true,
+    "shade": "Supplier shade — confirm before dispatch",
+    "shape": "Coffin",
+    "image": "/images/glowora/img_049_ca12bcd02d73.jpg",
+    "gallery": [
+      "/images/glowora/img_049_ca12bcd02d73.jpg",
+      "/images/glowora/img_050_e5d2160932e2.jpg",
+      "/images/glowora/img_049_ca12bcd02d73.jpg",
+      "/images/glowora/img_048_cdb3720e4f0a.jpg"
+    ],
+    "desc": "24pcs press-on nail set in coffin shape. Product appearance is shown in the supplied reference image.",
+    "details": "Supplier-sourced press-on nails. Confirm size, colour, availability and exact variant with the customer before accepting the order.",
+    "ingredients": [],
+    "use": "Follow the adhesive and care instructions supplied with the set."
+  },
+  {
+    "id": "nail03",
+    "name": "24pcs Gothic Cherry Gradient Press-On Nail Set",
+    "brand": "Glowora Nails",
+    "category": "Nails",
+    "sub": "Nails",
+    "size": "24pcs",
+    "price": 530,
+    "badge": "Made to order",
+    "best": false,
+    "preorder": true,
+    "shade": "Supplier shade — confirm before dispatch",
+    "shape": "Almond",
+    "image": "/images/glowora/img_051_07779147f1ae.jpg",
+    "gallery": [
+      "/images/glowora/img_051_07779147f1ae.jpg",
+      "/images/glowora/img_052_99e2cfa30624.jpg",
+      "/images/glowora/img_051_07779147f1ae.jpg",
+      "/images/glowora/img_048_cdb3720e4f0a.jpg"
+    ],
+    "desc": "24pcs press-on nail set in almond shape. Product appearance is shown in the supplied reference image.",
+    "details": "Supplier-sourced press-on nails. Confirm size, colour, availability and exact variant with the customer before accepting the order.",
+    "ingredients": [],
+    "use": "Follow the adhesive and care instructions supplied with the set."
+  },
+  {
+    "id": "nail04",
+    "name": "24pcs Leopard Pink French Press-On Nail Set",
+    "brand": "Glowora Nails",
+    "category": "Nails",
+    "sub": "Nails",
+    "size": "24pcs",
+    "price": 520,
+    "badge": "Made to order",
+    "best": false,
+    "preorder": true,
+    "shade": "Supplier shade — confirm before dispatch",
+    "shape": "Almond",
+    "image": "/images/glowora/img_053_83ea9ac512c6.jpg",
+    "gallery": [
+      "/images/glowora/img_053_83ea9ac512c6.jpg",
+      "/images/glowora/img_054_0cb78b8411e8.jpg",
+      "/images/glowora/img_053_83ea9ac512c6.jpg",
+      "/images/glowora/img_048_cdb3720e4f0a.jpg"
+    ],
+    "desc": "24pcs press-on nail set in almond shape. Product appearance is shown in the supplied reference image.",
+    "details": "Supplier-sourced press-on nails. Confirm size, colour, availability and exact variant with the customer before accepting the order.",
+    "ingredients": [],
+    "use": "Follow the adhesive and care instructions supplied with the set."
+  },
+  {
+    "id": "nail05",
+    "name": "24pcs Pink Cat-Eye Gold Line Press-On Nail Set",
+    "brand": "Glowora Nails",
+    "category": "Nails",
+    "sub": "Nails",
+    "size": "24pcs",
+    "price": 480,
+    "badge": "Made to order",
+    "best": false,
+    "preorder": true,
+    "shade": "Supplier shade — confirm before dispatch",
+    "shape": "Almond",
+    "image": "/images/glowora/img_055_a9803854b5c9.jpg",
+    "gallery": [
+      "/images/glowora/img_055_a9803854b5c9.jpg",
+      "/images/glowora/img_056_6efb1ef7973a.jpg",
+      "/images/glowora/img_056_6efb1ef7973a.jpg",
+      "/images/glowora/img_048_cdb3720e4f0a.jpg"
+    ],
+    "desc": "24pcs press-on nail set in almond shape. Product appearance is shown in the supplied reference image.",
+    "details": "Supplier-sourced press-on nails. Confirm size, colour, availability and exact variant with the customer before accepting the order.",
+    "ingredients": [],
+    "use": "Follow the adhesive and care instructions supplied with the set."
+  },
+  {
+    "id": "nail06",
+    "name": "96pcs 4-Colour Mixed Brown Oval Press-On Nail Set",
+    "brand": "Glowora Nails",
+    "category": "Nails",
+    "sub": "Nails",
+    "size": "96pcs",
+    "price": 650,
+    "badge": "Made to order",
+    "best": false,
+    "preorder": true,
+    "shade": "Supplier shade — confirm before dispatch",
+    "shape": "Oval",
+    "image": "/images/glowora/img_057_8fcd57ec64a1.jpg",
+    "gallery": [
+      "/images/glowora/img_057_8fcd57ec64a1.jpg",
+      "/images/glowora/img_058_e22b23973831.jpg",
+      "/images/glowora/img_058_e22b23973831.jpg",
+      "/images/glowora/img_048_cdb3720e4f0a.jpg"
+    ],
+    "desc": "96pcs press-on nail set in oval shape. Product appearance is shown in the supplied reference image.",
+    "details": "Supplier-sourced press-on nails. Confirm size, colour, availability and exact variant with the customer before accepting the order.",
+    "ingredients": [],
+    "use": "Follow the adhesive and care instructions supplied with the set."
+  },
+  {
+    "id": "nail07",
+    "name": "10pcs Autumn Leopard Almond Press-On Nail Set",
+    "brand": "Glowora Nails",
+    "category": "Nails",
+    "sub": "Nails",
+    "size": "10pcs",
+    "price": 600,
+    "badge": "Made to order",
+    "best": false,
+    "preorder": true,
+    "shade": "Supplier shade — confirm before dispatch",
+    "shape": "Almond",
+    "image": "/images/glowora/img_059_01af251ce919.jpg",
+    "gallery": [
+      "/images/glowora/img_059_01af251ce919.jpg",
+      "/images/glowora/img_060_40f10cd7ada0.jpg",
+      "/images/glowora/img_060_40f10cd7ada0.jpg",
+      "/images/glowora/img_048_cdb3720e4f0a.jpg"
+    ],
+    "desc": "10pcs press-on nail set in almond shape. Product appearance is shown in the supplied reference image.",
+    "details": "Supplier-sourced press-on nails. Confirm size, colour, availability and exact variant with the customer before accepting the order.",
+    "ingredients": [],
+    "use": "Follow the adhesive and care instructions supplied with the set."
+  },
+  {
+    "id": "nail08",
+    "name": "24pcs Cream White Bow Almond Press-On Nail Set",
+    "brand": "Glowora Nails",
+    "category": "Nails",
+    "sub": "Nails",
+    "size": "24pcs",
+    "price": 500,
+    "badge": "Made to order",
+    "best": false,
+    "preorder": true,
+    "shade": "Supplier shade — confirm before dispatch",
+    "shape": "Almond",
+    "image": "/images/glowora/img_061_53fda0bad4ea.jpg",
+    "gallery": [
+      "/images/glowora/img_061_53fda0bad4ea.jpg",
+      "/images/glowora/img_062_1d777ab41a68.jpg",
+      "/images/glowora/img_062_1d777ab41a68.jpg",
+      "/images/glowora/img_048_cdb3720e4f0a.jpg"
+    ],
+    "desc": "24pcs press-on nail set in almond shape. Product appearance is shown in the supplied reference image.",
+    "details": "Supplier-sourced press-on nails. Confirm size, colour, availability and exact variant with the customer before accepting the order.",
+    "ingredients": [],
+    "use": "Follow the adhesive and care instructions supplied with the set."
+  },
+  {
+    "id": "nail09",
+    "name": "24pcs Burgundy Brown Square Press-On Nail Set",
+    "brand": "Glowora Nails",
+    "category": "Nails",
+    "sub": "Nails",
+    "size": "24pcs",
+    "price": 500,
+    "badge": "Made to order",
+    "best": false,
+    "preorder": true,
+    "shade": "Supplier shade — confirm before dispatch",
+    "shape": "Square",
+    "image": "/images/glowora/img_063_56110b5d5aca.jpg",
+    "gallery": [
+      "/images/glowora/img_063_56110b5d5aca.jpg",
+      "/images/glowora/img_064_daad59c77d47.jpg",
+      "/images/glowora/img_063_56110b5d5aca.jpg",
+      "/images/glowora/img_048_cdb3720e4f0a.jpg"
+    ],
+    "desc": "24pcs press-on nail set in square shape. Product appearance is shown in the supplied reference image.",
+    "details": "Supplier-sourced press-on nails. Confirm size, colour, availability and exact variant with the customer before accepting the order.",
+    "ingredients": [],
+    "use": "Follow the adhesive and care instructions supplied with the set."
+  },
+  {
+    "id": "nail10",
+    "name": "24pcs Brown French Square Press-On Nail Set",
+    "brand": "Glowora Nails",
+    "category": "Nails",
+    "sub": "Nails",
+    "size": "24pcs",
+    "price": 500,
+    "badge": "Made to order",
+    "best": false,
+    "preorder": true,
+    "shade": "Supplier shade — confirm before dispatch",
+    "shape": "Square",
+    "image": "/images/glowora/img_065_01fc9942694b.jpg",
+    "gallery": [
+      "/images/glowora/img_065_01fc9942694b.jpg",
+      "/images/glowora/img_066_4cab189f963d.jpg",
+      "/images/glowora/img_065_01fc9942694b.jpg",
+      "/images/glowora/img_048_cdb3720e4f0a.jpg"
+    ],
+    "desc": "24pcs press-on nail set in square shape. Product appearance is shown in the supplied reference image.",
+    "details": "Supplier-sourced press-on nails. Confirm size, colour, availability and exact variant with the customer before accepting the order.",
+    "ingredients": [],
+    "use": "Follow the adhesive and care instructions supplied with the set."
+  },
+  {
+    "id": "nail11",
+    "name": "10pcs Handmade Almond Press-On Nail Set",
+    "brand": "Glowora Nails",
+    "category": "Nails",
+    "sub": "Nails",
+    "size": "10pcs",
+    "price": 500,
+    "badge": "Made to order",
+    "best": false,
+    "preorder": true,
+    "shade": "Supplier shade — confirm before dispatch",
+    "shape": "Almond",
+    "image": "/images/glowora/img_067_85d51e5863b3.jpg",
+    "gallery": [
+      "/images/glowora/img_067_85d51e5863b3.jpg",
+      "/images/glowora/img_068_57428c87c69a.jpg",
+      "/images/glowora/img_067_85d51e5863b3.jpg",
+      "/images/glowora/img_048_cdb3720e4f0a.jpg"
+    ],
+    "desc": "10pcs press-on nail set in almond shape. Product appearance is shown in the supplied reference image.",
+    "details": "Supplier-sourced press-on nails. Confirm size, colour, availability and exact variant with the customer before accepting the order.",
+    "ingredients": [],
+    "use": "Follow the adhesive and care instructions supplied with the set."
+  }
+]
